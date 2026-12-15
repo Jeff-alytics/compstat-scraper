@@ -2644,5 +2644,257 @@
     "month": 6,
     "offense": "Theft",
     "count": 498
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 66
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 55
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 79
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
+    "count": 7
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Robbery",
+    "count": 25
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Theft",
+    "count": 524
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Aggravated Assault",
+    "count": 49
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Burglary",
+    "count": 48
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Motor Vehicle Theft",
+    "count": 72
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Murder",
+    "count": 4
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Rape",
+    "count": 17
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Robbery",
+    "count": 16
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Theft",
+    "count": 499
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 61
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 58
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 55
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 1
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 16
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 18
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 471
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 49
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 57
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 40
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 12
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 14
+  },
+  {
+    "agency": "Lexington",
+    "state": "KY",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 483
   }
 ]
