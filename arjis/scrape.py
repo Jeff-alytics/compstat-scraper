@@ -200,6 +200,12 @@ def scrape(recent_months=None):
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
 
     session = requests.Session()
+    # The site returns an empty stub page to the default python-requests UA.
+    session.headers.update({
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,*/*",
+    })
 
     print("Loading page...", file=sys.stderr)
     r = session.get(URL, verify=False)

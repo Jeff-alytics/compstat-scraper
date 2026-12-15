@@ -187,6 +187,63 @@ def parse_pdf(pdf_bytes):
     return data
 
 
+# -- Month-At-A-Glance one-pagers ---------------------------------------------
+# The city stopped posting the "NIBRS Crime Data" PDF after June 2026 data and
+# now posts one "Month-At-A-Glance" PDF per month (first number column = that
+# month's count). Used to fill months the NIBRS PDF does not cover.
+
+GLANCE_ROWS = [
+    ("HOMICIDE", "Murder"),
+    ("RAPE", "Rape"),
+    ("ROBBERY", "Robbery"),
+    ("AGGRAVATED ASSAULT", "Aggravated Assault"),
+    ("BURGLARY", "Burglary"),
+    ("LARCENY / THEFT", "Theft"),
+    ("GRAND THEFT AUTO", "Motor Vehicle Theft"),
+]
+FULL_MONTHS = {
+    "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
+    "july": 7, "august": 8, "september": 9, "october": 10, "november": 11,
+    "december": 12,
+}
+
+
+def find_glance_urls(session, limit=10):
+    """Return Month-At-A-Glance PDF URLs, newest document ID first."""
+    r = session.get(PAGE_URL, timeout=30)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    found = {}
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if "showpublisheddocument" not in href.lower():
+            continue
+        if "at-a-glance" not in a.get_text().lower().replace(" ", "-"):
+            continue
+        m = re.search(r"/showpublisheddocument/(\d+)", href, re.IGNORECASE)
+        if m:
+            found[int(m.group(1))] = href if href.startswith("http") else BASE_URL + href
+    return [found[k] for k in sorted(found, reverse=True)][:limit]
+
+
+def parse_glance_pdf(pdf_bytes):
+    """Return (year, month, counts) from one Month-At-A-Glance PDF, or None."""
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        text = (pdf.pages[0].extract_text() or "")
+    m = re.search(r"^\s*([A-Z]+)\s+(20\d{2})\s*$", text, re.MULTILINE)
+    if not m or m.group(1).lower() not in FULL_MONTHS:
+        return None
+    year, month = int(m.group(2)), FULL_MONTHS[m.group(1).lower()]
+    counts = {}
+    for label, col in GLANCE_ROWS:
+        row = re.search(r"^" + re.escape(label) + r"\*?\s+([\d,]+)\s", text, re.MULTILINE)
+        if row:
+            counts[col] = int(row.group(1).replace(",", ""))
+    if len(counts) != len(GLANCE_ROWS):
+        return None
+    return year, month, counts
+
+
 # -- Main ---------------------------------------------------------------------
 
 def main():
@@ -221,6 +278,27 @@ def main():
     print("Coverage in PDF:")
     for yr in sorted(year_data):
         print(f"  {yr}: months {sorted(year_data[yr].keys())}")
+
+    # Fill months missing from the NIBRS PDF using the Month-At-A-Glance PDFs
+    # (newest document first, so a corrected re-post wins).
+    try:
+        seen = set()
+        for gurl in find_glance_urls(session):
+            gr = session.get(gurl, timeout=60)
+            gr.raise_for_status()
+            parsed = parse_glance_pdf(gr.content)
+            if not parsed:
+                print(f"  WARNING: could not parse Month-At-A-Glance {gurl}")
+                continue
+            gy, gm, gc = parsed
+            if (gy, gm) in seen:
+                continue
+            seen.add((gy, gm))
+            if gm not in year_data.get(gy, {}):
+                year_data.setdefault(gy, {})[gm] = gc
+                print(f"  Month-At-A-Glance supplies {gy}-{gm:02d}")
+    except Exception as e:
+        print(f"  WARNING: Month-At-A-Glance fallback failed: {e}")
 
     records = []
     for yr, mo in rolling:

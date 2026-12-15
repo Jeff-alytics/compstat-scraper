@@ -37,6 +37,12 @@ CRIMES = {
     "Motor Vehicle Theft": "240",
 }
 
+# The site returns HTTP 500 to the default python-requests User-Agent.
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+}
+
 MONTH_ABBR = {
     "Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "Jun": 6,
     "Jul": 7, "Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12,
@@ -46,7 +52,7 @@ MONTH_ABBR = {
 def get_with_retry(url, params=None, retries=3, delay=5):
     for attempt in range(retries):
         try:
-            r = requests.get(url, params=params, timeout=60)
+            r = requests.get(url, params=params, timeout=60, headers=HEADERS)
             r.raise_for_status()
             return r
         except Exception as e:
