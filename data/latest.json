@@ -2,7 +2,7 @@
   {
     "agency": "Battle Creek Police Department",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Murder",
     "count": 0,
     "state": "MI",
@@ -11,2061 +11,45 @@
   {
     "agency": "Battle Creek Police Department",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Rape",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 34,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 24,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 81,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 10,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 10,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 88,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 32,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 149,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Lansing Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 54,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 6,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 2,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 30,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 17,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 116,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 13,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 14,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 53,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 26,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 126,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 22,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 22,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 20,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 126,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 40,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 304,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Grand Rapids Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 40,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 8,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 2,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 34,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 10,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 138,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kent County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 11,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 21,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 70,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kentwood Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 19,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 93,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Wyoming Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
     "count": 4,
     "state": "MI",
     "type": "City"
   },
   {
-    "agency": "Livingston County Sheriff's Office",
+    "agency": "Battle Creek Police Department",
     "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 3,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 3,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 28,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Livingston County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 16,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 99,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Clinton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 19,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 4,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Robbery",
     "count": 1,
     "state": "MI",
-    "type": "County"
+    "type": "City"
   },
   {
-    "agency": "Macomb County Sheriff's Office",
+    "agency": "Battle Creek Police Department",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Aggravated Assault",
-    "count": 13,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 2,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
     "count": 33,
     "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Macomb County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 4,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
     "type": "City"
   },
   {
-    "agency": "Saint Clair Shores Police Department",
+    "agency": "Battle Creek Police Department",
     "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Burglary",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 28,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Saint Clair Shores Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 25,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Shelby Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 26,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 95,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Sterling Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 44,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 21,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 137,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Warren Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 30,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 28,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Farmington Hills Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 4,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 19,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Novi Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 4,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 32,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Royal Oak Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 4,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 27,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 13,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 105,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Southfield Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 28,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 70,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Troy Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 11,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 41,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Waterford Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "West Bloomfield Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 20,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 14,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 164,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Ann Arbor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 3,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 34,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 8,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 55,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Washtenaw County Sheriff's Office",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 9,
-    "state": "MI",
-    "type": "County"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
     "count": 18,
     "state": "MI",
     "type": "City"
   },
   {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 60,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Canton Township Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 19,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 48,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Heights Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 20,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 19,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 143,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Dearborn Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 15,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 8,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 37,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 92,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 737,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 306,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 1325,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Detroit Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 501,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 10,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 68,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Livonia Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 6,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 28,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 17,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 63,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Taylor Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 13,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 2,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 3,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 22,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 14,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 53,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Westland Police Department",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 15,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 6,
-    "offense": "Murder",
-    "count": 0,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 6,
-    "offense": "Rape",
-    "count": 4,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 6,
-    "offense": "Robbery",
-    "count": 1,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 6,
-    "offense": "Aggravated Assault",
-    "count": 33,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Battle Creek Police Department",
-    "year": 2026,
-    "month": 6,
-    "offense": "Burglary",
-    "count": 17,
-    "state": "MI",
-    "type": "City"
-  },
-  {
     "agency": "Battle Creek Police Department",
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 80,
+    "count": 81,
     "state": "MI",
     "type": "City"
   },
@@ -2317,7 +301,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 139,
+    "count": 141,
     "state": "MI",
     "type": "City"
   },
@@ -2470,7 +454,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Rape",
-    "count": 1,
+    "count": 2,
     "state": "MI",
     "type": "City"
   },
@@ -2506,7 +490,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 85,
+    "count": 86,
     "state": "MI",
     "type": "City"
   },
@@ -2569,7 +553,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 91,
+    "count": 92,
     "state": "MI",
     "type": "City"
   },
@@ -2821,7 +805,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 29,
+    "count": 30,
     "state": "MI",
     "type": "City"
   },
@@ -2866,7 +850,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 13,
+    "count": 14,
     "state": "MI",
     "type": "City"
   },
@@ -3514,7 +1498,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 151,
+    "count": 152,
     "state": "MI",
     "type": "City"
   },
@@ -3640,7 +1624,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 63,
+    "count": 64,
     "state": "MI",
     "type": "City"
   },
@@ -3766,7 +1750,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 151,
+    "count": 152,
     "state": "MI",
     "type": "City"
   },
@@ -3811,7 +1795,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 711,
+    "count": 709,
     "state": "MI",
     "type": "City"
   },
@@ -3820,7 +1804,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 276,
+    "count": 274,
     "state": "MI",
     "type": "City"
   },
@@ -3829,7 +1813,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 1381,
+    "count": 1377,
     "state": "MI",
     "type": "City"
   },
@@ -3838,7 +1822,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
-    "count": 494,
+    "count": 492,
     "state": "MI",
     "type": "City"
   },
@@ -4018,7 +2002,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 81,
+    "count": 82,
     "state": "MI",
     "type": "City"
   },
@@ -4189,7 +2173,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 94,
+    "count": 95,
     "state": "MI",
     "type": "City"
   },
@@ -4216,7 +2200,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 47,
+    "count": 48,
     "state": "MI",
     "type": "City"
   },
@@ -4297,15 +2281,6 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 7,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 7,
-    "offense": "Robbery",
     "count": 8,
     "state": "MI",
     "type": "City"
@@ -4314,8 +2289,17 @@
     "agency": "Kalamazoo Department of Public Safety",
     "year": 2026,
     "month": 7,
+    "offense": "Robbery",
+    "count": 13,
+    "state": "MI",
+    "type": "City"
+  },
+  {
+    "agency": "Kalamazoo Department of Public Safety",
+    "year": 2026,
+    "month": 7,
     "offense": "Aggravated Assault",
-    "count": 45,
+    "count": 54,
     "state": "MI",
     "type": "City"
   },
@@ -4324,7 +2308,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 36,
+    "count": 41,
     "state": "MI",
     "type": "City"
   },
@@ -4333,7 +2317,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 155,
+    "count": 190,
     "state": "MI",
     "type": "City"
   },
@@ -4342,7 +2326,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 34,
+    "count": 44,
     "state": "MI",
     "type": "City"
   },
@@ -4423,7 +2407,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 8,
+    "count": 9,
     "state": "MI",
     "type": "County"
   },
@@ -4468,7 +2452,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 13,
+    "count": 14,
     "state": "MI",
     "type": "County"
   },
@@ -4522,7 +2506,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 78,
+    "count": 84,
     "state": "MI",
     "type": "City"
   },
@@ -4531,7 +2515,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 24,
+    "count": 23,
     "state": "MI",
     "type": "City"
   },
@@ -4837,7 +2821,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 29,
+    "count": 30,
     "state": "MI",
     "type": "City"
   },
@@ -4846,7 +2830,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 5,
+    "count": 6,
     "state": "MI",
     "type": "City"
   },
@@ -5656,7 +3640,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 72,
+    "count": 73,
     "state": "MI",
     "type": "City"
   },
@@ -5800,7 +3784,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Murder",
-    "count": 15,
+    "count": 13,
     "state": "MI",
     "type": "City"
   },
@@ -5809,7 +3793,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 50,
+    "count": 51,
     "state": "MI",
     "type": "City"
   },
@@ -5818,7 +3802,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Robbery",
-    "count": 85,
+    "count": 84,
     "state": "MI",
     "type": "City"
   },
@@ -5827,7 +3811,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 681,
+    "count": 686,
     "state": "MI",
     "type": "City"
   },
@@ -5836,7 +3820,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 321,
+    "count": 322,
     "state": "MI",
     "type": "City"
   },
@@ -5845,7 +3829,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 1461,
+    "count": 1460,
     "state": "MI",
     "type": "City"
   },
@@ -5854,7 +3838,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 544,
+    "count": 543,
     "state": "MI",
     "type": "City"
   },
@@ -6034,7 +4018,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 93,
+    "count": 94,
     "state": "MI",
     "type": "City"
   },
@@ -6061,7 +4045,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 7,
+    "count": 8,
     "state": "MI",
     "type": "City"
   },
@@ -6088,7 +4072,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 19,
+    "count": 20,
     "state": "MI",
     "type": "City"
   },
@@ -6367,7 +4351,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Murder",
-    "count": 0,
+    "count": 1,
     "state": "MI",
     "type": "City"
   },
@@ -6376,15 +4360,6 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 5,
-    "state": "MI",
-    "type": "City"
-  },
-  {
-    "agency": "Kalamazoo Department of Public Safety",
-    "year": 2026,
-    "month": 8,
-    "offense": "Robbery",
     "count": 7,
     "state": "MI",
     "type": "City"
@@ -6393,8 +4368,17 @@
     "agency": "Kalamazoo Department of Public Safety",
     "year": 2026,
     "month": 8,
+    "offense": "Robbery",
+    "count": 9,
+    "state": "MI",
+    "type": "City"
+  },
+  {
+    "agency": "Kalamazoo Department of Public Safety",
+    "year": 2026,
+    "month": 8,
     "offense": "Aggravated Assault",
-    "count": 51,
+    "count": 66,
     "state": "MI",
     "type": "City"
   },
@@ -6403,7 +4387,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 24,
+    "count": 30,
     "state": "MI",
     "type": "City"
   },
@@ -6412,7 +4396,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 146,
+    "count": 167,
     "state": "MI",
     "type": "City"
   },
@@ -6421,7 +4405,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 27,
+    "count": 32,
     "state": "MI",
     "type": "City"
   },
@@ -6520,7 +4504,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 3,
+    "count": 4,
     "state": "MI",
     "type": "County"
   },
@@ -6529,7 +4513,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 5,
+    "count": 6,
     "state": "MI",
     "type": "County"
   },
@@ -6538,7 +4522,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 26,
+    "count": 30,
     "state": "MI",
     "type": "County"
   },
@@ -6547,7 +4531,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 4,
+    "count": 5,
     "state": "MI",
     "type": "County"
   },
@@ -6565,7 +4549,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 0,
+    "count": 1,
     "state": "MI",
     "type": "City"
   },
@@ -6664,7 +4648,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 99,
+    "count": 101,
     "state": "MI",
     "type": "City"
   },
@@ -6673,7 +4657,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 14,
+    "count": 13,
     "state": "MI",
     "type": "City"
   },
@@ -7024,7 +5008,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 15,
+    "count": 16,
     "state": "MI",
     "type": "City"
   },
@@ -7357,7 +5341,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 122,
+    "count": 123,
     "state": "MI",
     "type": "City"
   },
@@ -7546,7 +5530,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 13,
+    "count": 14,
     "state": "MI",
     "type": "City"
   },
@@ -7744,7 +5728,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 5,
+    "count": 6,
     "state": "MI",
     "type": "City"
   },
@@ -7843,7 +5827,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 22,
+    "count": 23,
     "state": "MI",
     "type": "City"
   },
@@ -7861,7 +5845,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 130,
+    "count": 131,
     "state": "MI",
     "type": "City"
   },
@@ -7879,7 +5863,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Murder",
-    "count": 11,
+    "count": 12,
     "state": "MI",
     "type": "City"
   },
@@ -7888,7 +5872,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 58,
+    "count": 60,
     "state": "MI",
     "type": "City"
   },
@@ -7897,7 +5881,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Robbery",
-    "count": 105,
+    "count": 104,
     "state": "MI",
     "type": "City"
   },
@@ -7906,7 +5890,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 660,
+    "count": 659,
     "state": "MI",
     "type": "City"
   },
@@ -7915,7 +5899,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 352,
+    "count": 355,
     "state": "MI",
     "type": "City"
   },
@@ -7924,7 +5908,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 1370,
+    "count": 1375,
     "state": "MI",
     "type": "City"
   },
@@ -7933,7 +5917,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 555,
+    "count": 554,
     "state": "MI",
     "type": "City"
   },
@@ -8050,7 +6034,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 68,
+    "count": 67,
     "state": "MI",
     "type": "City"
   },
@@ -8158,7 +6142,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 39,
+    "count": 40,
     "state": "MI",
     "type": "City"
   },
@@ -8167,7 +6151,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 13,
+    "count": 14,
     "state": "MI",
     "type": "City"
   },
@@ -8176,7 +6160,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 100,
+    "count": 101,
     "state": "MI",
     "type": "City"
   },
@@ -8266,7 +6250,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 7,
+    "count": 8,
     "state": "MI",
     "type": "City"
   },
@@ -8302,7 +6286,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 118,
+    "count": 120,
     "state": "MI",
     "type": "City"
   },
@@ -8383,7 +6367,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Murder",
-    "count": 1,
+    "count": 2,
     "state": "MI",
     "type": "City"
   },
@@ -8392,7 +6376,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 1,
+    "count": 2,
     "state": "MI",
     "type": "City"
   },
@@ -8401,7 +6385,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 0,
+    "count": 10,
     "state": "MI",
     "type": "City"
   },
@@ -8410,7 +6394,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 5,
+    "count": 52,
     "state": "MI",
     "type": "City"
   },
@@ -8419,7 +6403,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 7,
+    "count": 39,
     "state": "MI",
     "type": "City"
   },
@@ -8428,7 +6412,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 19,
+    "count": 141,
     "state": "MI",
     "type": "City"
   },
@@ -8437,7 +6421,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 6,
+    "count": 27,
     "state": "MI",
     "type": "City"
   },
@@ -8518,7 +6502,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 11,
+    "count": 12,
     "state": "MI",
     "type": "County"
   },
@@ -8536,7 +6520,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 8,
+    "count": 9,
     "state": "MI",
     "type": "County"
   },
@@ -8545,7 +6529,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 4,
+    "count": 5,
     "state": "MI",
     "type": "County"
   },
@@ -8554,7 +6538,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 51,
+    "count": 59,
     "state": "MI",
     "type": "County"
   },
@@ -8563,7 +6547,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 9,
+    "count": 11,
     "state": "MI",
     "type": "County"
   },
@@ -8608,7 +6592,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 10,
+    "count": 11,
     "state": "MI",
     "type": "City"
   },
@@ -8617,7 +6601,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 61,
+    "count": 65,
     "state": "MI",
     "type": "City"
   },
@@ -8626,7 +6610,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 15,
+    "count": 17,
     "state": "MI",
     "type": "City"
   },
@@ -8653,7 +6637,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 2,
+    "count": 3,
     "state": "MI",
     "type": "City"
   },
@@ -8680,7 +6664,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 118,
+    "count": 122,
     "state": "MI",
     "type": "City"
   },
@@ -9022,7 +7006,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 14,
+    "count": 15,
     "state": "MI",
     "type": "City"
   },
@@ -9067,7 +7051,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 22,
+    "count": 23,
     "state": "MI",
     "type": "City"
   },
@@ -9184,7 +7168,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 22,
+    "count": 21,
     "state": "MI",
     "type": "City"
   },
@@ -9310,7 +7294,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 101,
+    "count": 103,
     "state": "MI",
     "type": "City"
   },
@@ -9373,7 +7357,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 70,
+    "count": 71,
     "state": "MI",
     "type": "City"
   },
@@ -9625,7 +7609,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 60,
+    "count": 59,
     "state": "MI",
     "type": "County"
   },
@@ -9688,7 +7672,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 59,
+    "count": 60,
     "state": "MI",
     "type": "City"
   },
@@ -9796,7 +7780,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 21,
+    "count": 20,
     "state": "MI",
     "type": "City"
   },
@@ -9814,7 +7798,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 133,
+    "count": 134,
     "state": "MI",
     "type": "City"
   },
@@ -9832,7 +7816,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Murder",
-    "count": 7,
+    "count": 8,
     "state": "MI",
     "type": "City"
   },
@@ -9841,7 +7825,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 43,
+    "count": 44,
     "state": "MI",
     "type": "City"
   },
@@ -9850,7 +7834,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 80,
+    "count": 77,
     "state": "MI",
     "type": "City"
   },
@@ -9859,7 +7843,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 571,
+    "count": 567,
     "state": "MI",
     "type": "City"
   },
@@ -9868,7 +7852,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 357,
+    "count": 362,
     "state": "MI",
     "type": "City"
   },
@@ -9877,7 +7861,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1346,
+    "count": 1361,
     "state": "MI",
     "type": "City"
   },
@@ -9940,7 +7924,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 109,
+    "count": 110,
     "state": "MI",
     "type": "City"
   },
@@ -10003,7 +7987,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 74,
+    "count": 76,
     "state": "MI",
     "type": "City"
   },
@@ -10012,7 +7996,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 9,
+    "count": 10,
     "state": "MI",
     "type": "City"
   },
@@ -10030,7 +8014,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 4,
+    "count": 5,
     "state": "MI",
     "type": "City"
   },
