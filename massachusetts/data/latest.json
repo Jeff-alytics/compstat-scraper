@@ -4,69 +4,6 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 9
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 6
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 4
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Robbery",
-    "count": 1
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Theft",
-    "count": 24
-  },
-  {
-    "agency": "Barnstable",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
     "month": 5,
     "offense": "Aggravated Assault",
     "count": 6
@@ -123,7 +60,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 21
+    "count": 22
   },
   {
     "agency": "Barnstable",
@@ -132,7 +69,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 7
   },
   {
     "agency": "Barnstable",
@@ -141,7 +78,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 0
+    "count": 4
   },
   {
     "agency": "Barnstable",
@@ -150,7 +87,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 2
   },
   {
     "agency": "Barnstable",
@@ -168,7 +105,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Rape",
-    "count": 0
+    "count": 2
   },
   {
     "agency": "Barnstable",
@@ -186,7 +123,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 0
+    "count": 25
   },
   {
     "agency": "Barnstable",
@@ -195,7 +132,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 11
   },
   {
     "agency": "Barnstable",
@@ -204,7 +141,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 0
+    "count": 8
   },
   {
     "agency": "Barnstable",
@@ -231,7 +168,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 0
+    "count": 2
   },
   {
     "agency": "Barnstable",
@@ -240,7 +177,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Robbery",
-    "count": 0
+    "count": 1
   },
   {
     "agency": "Barnstable",
@@ -249,7 +186,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 0
+    "count": 39
   },
   {
     "agency": "Barnstable",
@@ -378,67 +315,67 @@
     "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 248
+    "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 88
+    "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 78
+    "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 10
+    "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 64
+    "count": 0
   },
   {
-    "agency": "Boston",
+    "agency": "Barnstable",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 956
+    "count": 0
   },
   {
     "agency": "Boston",
@@ -501,7 +438,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 982
+    "count": 984
   },
   {
     "agency": "Boston",
@@ -564,7 +501,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 985
+    "count": 984
   },
   {
     "agency": "Boston",
@@ -591,7 +528,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 129
+    "count": 130
   },
   {
     "agency": "Boston",
@@ -627,7 +564,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 961
+    "count": 965
   },
   {
     "agency": "Boston",
@@ -636,7 +573,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 275
+    "count": 276
   },
   {
     "agency": "Boston",
@@ -645,7 +582,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 80
+    "count": 81
   },
   {
     "agency": "Boston",
@@ -654,7 +591,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 105
+    "count": 106
   },
   {
     "agency": "Boston",
@@ -690,7 +627,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 995
+    "count": 996
   },
   {
     "agency": "Boston",
@@ -717,7 +654,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 91
+    "count": 93
   },
   {
     "agency": "Boston",
@@ -735,7 +672,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 19
+    "count": 20
   },
   {
     "agency": "Boston",
@@ -744,7 +681,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 58
+    "count": 60
   },
   {
     "agency": "Boston",
@@ -753,70 +690,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 954
+    "count": 961
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 45
+    "count": 226
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 31
+    "count": 79
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 27
+    "count": 52
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
-    "count": 0
+    "count": 1
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 6
+    "count": 12
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 6
+    "count": 71
   },
   {
-    "agency": "Brockton",
+    "agency": "Boston",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 63
+    "count": 838
   },
   {
     "agency": "Brockton",
@@ -987,7 +924,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 10
+    "count": 11
   },
   {
     "agency": "Brockton",
@@ -1134,67 +1071,67 @@
     "count": 74
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 5
+    "count": 26
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 2
+    "count": 18
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 3
+    "count": 25
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 0
+    "count": 6
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 0
+    "count": 1
   },
   {
-    "agency": "Brookline",
+    "agency": "Brockton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 35
+    "count": 71
   },
   {
     "agency": "Brookline",
@@ -1512,67 +1449,67 @@
     "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 31
+    "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 27
+    "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 5
+    "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 3
+    "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 5
+    "count": 0
   },
   {
-    "agency": "Cambridge",
+    "agency": "Brookline",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 178
+    "count": 0
   },
   {
     "agency": "Cambridge",
@@ -1887,70 +1824,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 226
+    "count": 227
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 22
+    "count": 34
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 11
+    "count": 19
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 3
+    "count": 14
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
     "count": 3
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 0
+    "count": 6
   },
   {
-    "agency": "Chicopee",
+    "agency": "Cambridge",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 64
+    "count": 232
   },
   {
     "agency": "Chicopee",
@@ -2083,6 +2020,69 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 12
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 7
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 4
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Robbery",
+    "count": 2
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Theft",
+    "count": 60
+  },
+  {
+    "agency": "Chicopee",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
     "count": 16
@@ -2166,7 +2166,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 5
   },
   {
     "agency": "Chicopee",
@@ -2205,67 +2205,67 @@
     "count": 66
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 7
+    "count": 29
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 4
+    "count": 9
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 2
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 1
+    "count": 4
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 6
+    "count": 4
   },
   {
-    "agency": "Everett",
+    "agency": "Chicopee",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 38
+    "count": 54
   },
   {
     "agency": "Everett",
@@ -2583,67 +2583,67 @@
     "count": 40
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 49
+    "count": 2
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 13
+    "count": 5
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 2
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 5
+    "count": 1
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 5
+    "count": 0
   },
   {
-    "agency": "Fall River",
+    "agency": "Everett",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 104
+    "count": 31
   },
   {
     "agency": "Fall River",
@@ -2895,7 +2895,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 134
+    "count": 137
   },
   {
     "agency": "Fall River",
@@ -2904,7 +2904,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 42
   },
   {
     "agency": "Fall River",
@@ -2912,116 +2912,116 @@
     "type": "City",
     "year": 2026,
     "month": 9,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Fall River",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Fall River",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Fall River",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Fall River",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Fall River",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 15
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
     "offense": "Burglary",
     "count": 10
   },
   {
-    "agency": "Framingham",
+    "agency": "Fall River",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 2
+    "count": 8
   },
   {
-    "agency": "Framingham",
+    "agency": "Fall River",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Framingham",
+    "agency": "Fall River",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Rape",
-    "count": 1
+    "count": 5
   },
   {
-    "agency": "Framingham",
+    "agency": "Fall River",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 5
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 106
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Fall River",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Framingham",
+    "agency": "Fall River",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 46
+    "count": 0
   },
   {
     "agency": "Framingham",
@@ -3093,7 +3093,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 21
+    "count": 22
   },
   {
     "agency": "Framingham",
@@ -3111,6 +3111,87 @@
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
+    "count": 2
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Theft",
+    "count": 48
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 19
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 29
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 2
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
     "count": 1
   },
   {
@@ -3118,90 +3199,9 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Theft",
-    "count": 47
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Framingham",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
     "month": 7,
     "offense": "Robbery",
-    "count": 0
+    "count": 1
   },
   {
     "agency": "Framingham",
@@ -3210,7 +3210,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 0
+    "count": 26
   },
   {
     "agency": "Framingham",
@@ -3335,6 +3335,69 @@
     "type": "City",
     "year": 2026,
     "month": 9,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Framingham",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Theft",
     "count": 0
   },
@@ -3343,7 +3406,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 6,
     "offense": "Aggravated Assault",
     "count": 16
   },
@@ -3352,70 +3415,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 2
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 2
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Theft",
-    "count": 25
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 16
-  },
-  {
-    "agency": "Haverhill",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Burglary",
     "count": 3
   },
@@ -3424,7 +3424,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Motor Vehicle Theft",
     "count": 2
   },
@@ -3433,7 +3433,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Murder",
     "count": 0
   },
@@ -3442,7 +3442,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Rape",
     "count": 0
   },
@@ -3451,7 +3451,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Robbery",
     "count": 0
   },
@@ -3460,7 +3460,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
+    "month": 6,
     "offense": "Theft",
     "count": 34
   },
@@ -3469,7 +3469,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Aggravated Assault",
     "count": 28
   },
@@ -3478,7 +3478,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Burglary",
     "count": 5
   },
@@ -3487,7 +3487,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Motor Vehicle Theft",
     "count": 2
   },
@@ -3496,7 +3496,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Murder",
     "count": 0
   },
@@ -3505,7 +3505,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Rape",
     "count": 0
   },
@@ -3514,7 +3514,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Robbery",
     "count": 0
   },
@@ -3523,7 +3523,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 6,
+    "month": 7,
     "offense": "Theft",
     "count": 38
   },
@@ -3532,7 +3532,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Aggravated Assault",
     "count": 20
   },
@@ -3541,7 +3541,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Burglary",
     "count": 4
   },
@@ -3550,7 +3550,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Motor Vehicle Theft",
     "count": 10
   },
@@ -3559,7 +3559,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Murder",
     "count": 0
   },
@@ -3568,7 +3568,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Rape",
     "count": 0
   },
@@ -3577,7 +3577,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Robbery",
     "count": 1
   },
@@ -3586,7 +3586,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 7,
+    "month": 8,
     "offense": "Theft",
     "count": 47
   },
@@ -3595,7 +3595,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Aggravated Assault",
     "count": 20
   },
@@ -3604,7 +3604,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Burglary",
     "count": 0
   },
@@ -3613,7 +3613,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Motor Vehicle Theft",
     "count": 3
   },
@@ -3622,7 +3622,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Murder",
     "count": 0
   },
@@ -3631,7 +3631,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Rape",
     "count": 0
   },
@@ -3640,7 +3640,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Robbery",
     "count": 0
   },
@@ -3649,7 +3649,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 8,
+    "month": 9,
     "offense": "Theft",
     "count": 28
   },
@@ -3658,7 +3658,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Aggravated Assault",
     "count": 35
   },
@@ -3667,7 +3667,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Burglary",
     "count": 3
   },
@@ -3676,7 +3676,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
     "count": 2
   },
@@ -3685,7 +3685,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
@@ -3694,7 +3694,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Rape",
     "count": 0
   },
@@ -3703,7 +3703,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Robbery",
     "count": 0
   },
@@ -3712,7 +3712,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 9,
+    "month": 10,
     "offense": "Theft",
     "count": 24
   },
@@ -3721,72 +3721,9 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 29
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 20
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 6
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Robbery",
-    "count": 7
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Theft",
-    "count": 39
-  },
-  {
-    "agency": "Lawrence",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
     "month": 5,
     "offense": "Aggravated Assault",
-    "count": 27
+    "count": 26
   },
   {
     "agency": "Lawrence",
@@ -3813,7 +3750,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Murder",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "Lawrence",
@@ -4029,7 +3966,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 47
+    "count": 48
   },
   {
     "agency": "Lawrence",
@@ -4038,7 +3975,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 20
+    "count": 22
   },
   {
     "agency": "Lawrence",
@@ -4047,7 +3984,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Lawrence",
@@ -4083,7 +4020,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Lawrence",
@@ -4092,70 +4029,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 50
+    "count": 54
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 43
+    "count": 29
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 8
+    "count": 7
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 5
+    "count": 3
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 2
+    "count": 3
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 4
+    "count": 3
   },
   {
-    "agency": "Lowell",
+    "agency": "Lawrence",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 89
+    "count": 65
   },
   {
     "agency": "Lowell",
@@ -4416,7 +4353,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 48
   },
   {
     "agency": "Lowell",
@@ -4425,7 +4362,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 0
+    "count": 18
   },
   {
     "agency": "Lowell",
@@ -4434,7 +4371,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 13
   },
   {
     "agency": "Lowell",
@@ -4452,7 +4389,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 0
+    "count": 4
   },
   {
     "agency": "Lowell",
@@ -4461,7 +4398,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 1
+    "count": 6
   },
   {
     "agency": "Lowell",
@@ -4470,70 +4407,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1
+    "count": 74
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 40
+    "count": 0
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 10
+    "count": 1
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 3
+    "count": 0
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 2
+    "count": 0
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 5
+    "count": 0
   },
   {
-    "agency": "Lynn",
+    "agency": "Lowell",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 52
+    "count": 2
   },
   {
     "agency": "Lynn",
@@ -4851,67 +4788,67 @@
     "count": 67
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 5
+    "count": 37
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 10
+    "count": 19
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 6
+    "count": 9
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 1
+    "count": 2
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 3
+    "count": 2
   },
   {
-    "agency": "Malden",
+    "agency": "Lynn",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 69
+    "count": 82
   },
   {
     "agency": "Malden",
@@ -5229,67 +5166,67 @@
     "count": 45
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 3
+    "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 13
+    "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
     "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Medford",
+    "agency": "Malden",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 37
+    "count": 0
   },
   {
     "agency": "Medford",
@@ -5487,7 +5424,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 9
   },
   {
     "agency": "Medford",
@@ -5495,179 +5432,179 @@
     "type": "City",
     "year": 2026,
     "month": 8,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Medford",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Methuen",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 10
-  },
-  {
-    "agency": "Methuen",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
     "offense": "Burglary",
     "count": 3
   },
   {
-    "agency": "Methuen",
+    "agency": "Medford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 2
+    "count": 4
   },
   {
-    "agency": "Methuen",
+    "agency": "Medford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Methuen",
+    "agency": "Medford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Rape",
-    "count": 0
+    "count": 3
   },
   {
-    "agency": "Methuen",
+    "agency": "Medford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Methuen",
+    "agency": "Medford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Theft",
-    "count": 28
+    "count": 27
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Medford",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 0
   },
   {
     "agency": "Methuen",
@@ -5982,70 +5919,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 38
+    "count": 39
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 15
+    "count": 9
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 14
+    "count": 6
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 13
+    "count": 3
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 4
+    "count": 0
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 6
+    "count": 0
   },
   {
-    "agency": "New Bedford",
+    "agency": "Methuen",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 99
+    "count": 34
   },
   {
     "agency": "New Bedford",
@@ -6279,7 +6216,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 6
+    "count": 5
   },
   {
     "agency": "New Bedford",
@@ -6360,448 +6297,448 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 82
+    "count": 84
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 26
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 0
+    "count": 21
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 25
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 0
+    "count": 6
   },
   {
-    "agency": "Newton",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Newton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 10
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 2
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
     "count": 3
   },
   {
-    "agency": "Peabody",
+    "agency": "New Bedford",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
+    "offense": "Theft",
+    "count": 90
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Aggravated Assault",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Burglary",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Motor Vehicle Theft",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Peabody",
+    "agency": "Newton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Rape",
-    "count": 2
+    "count": 3
   },
   {
-    "agency": "Peabody",
+    "agency": "Newton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Peabody",
+    "agency": "Newton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Theft",
-    "count": 19
+    "count": 26
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Aggravated Assault",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Burglary",
+    "count": 3
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Theft",
+    "count": 40
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 4
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Theft",
+    "count": 24
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Aggravated Assault",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Burglary",
+    "count": 6
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Theft",
+    "count": 45
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 24
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 1
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 2
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Newton",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 24
   },
   {
     "agency": "Peabody",
@@ -6873,7 +6810,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 13
   },
   {
     "agency": "Peabody",
@@ -6882,304 +6819,304 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Peabody",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 17
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 12
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 4
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Rape",
     "count": 3
   },
   {
-    "agency": "Pittsfield",
+    "agency": "Peabody",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 6,
+    "offense": "Motor Vehicle Theft",
+    "count": 5
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Robbery",
+    "count": 1
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Theft",
+    "count": 24
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 9
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 4
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 3
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Robbery",
+    "count": 1
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Theft",
+    "count": 18
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Pittsfield",
+    "agency": "Peabody",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 8,
     "offense": "Theft",
-    "count": 22
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Peabody",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 0
   },
   {
     "agency": "Pittsfield",
@@ -7242,6 +7179,15 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
+    "count": 29
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Aggravated Assault",
     "count": 28
   },
   {
@@ -7250,17 +7196,8 @@
     "type": "City",
     "year": 2026,
     "month": 6,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
     "offense": "Burglary",
-    "count": 0
+    "count": 9
   },
   {
     "agency": "Pittsfield",
@@ -7268,296 +7205,296 @@
     "type": "City",
     "year": 2026,
     "month": 6,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 6,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 8,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Pittsfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 10
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 3
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
     "offense": "Motor Vehicle Theft",
     "count": 3
   },
   {
-    "agency": "Plymouth",
+    "agency": "Pittsfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 6,
     "offense": "Murder",
-    "count": 0
+    "count": 2
   },
   {
-    "agency": "Plymouth",
+    "agency": "Pittsfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 6,
     "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
+    "offense": "Robbery",
     "count": 1
   },
   {
-    "agency": "Plymouth",
+    "agency": "Pittsfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 6,
+    "offense": "Theft",
+    "count": 28
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Aggravated Assault",
+    "count": 17
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Burglary",
+    "count": 5
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Motor Vehicle Theft",
+    "count": 2
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
+    "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 7,
     "offense": "Robbery",
     "count": 0
   },
   {
-    "agency": "Plymouth",
+    "agency": "Pittsfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 7,
     "offense": "Theft",
-    "count": 24
+    "count": 22
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 8,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Pittsfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 0
   },
   {
     "agency": "Plymouth",
@@ -7629,7 +7566,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
-    "count": 9
+    "count": 12
   },
   {
     "agency": "Plymouth",
@@ -7638,7 +7575,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 28
+    "count": 29
   },
   {
     "agency": "Plymouth",
@@ -7683,7 +7620,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 34
+    "count": 36
   },
   {
     "agency": "Plymouth",
@@ -7692,7 +7629,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 35
   },
   {
     "agency": "Plymouth",
@@ -7701,7 +7638,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 0
+    "count": 2
   },
   {
     "agency": "Plymouth",
@@ -7710,7 +7647,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 3
   },
   {
     "agency": "Plymouth",
@@ -7728,7 +7665,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 0
+    "count": 3
   },
   {
     "agency": "Plymouth",
@@ -7746,7 +7683,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 0
+    "count": 32
   },
   {
     "agency": "Plymouth",
@@ -7755,7 +7692,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 16
   },
   {
     "agency": "Plymouth",
@@ -7764,7 +7701,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 0
+    "count": 2
   },
   {
     "agency": "Plymouth",
@@ -7773,7 +7710,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 1
   },
   {
     "agency": "Plymouth",
@@ -7791,7 +7728,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 0
+    "count": 3
   },
   {
     "agency": "Plymouth",
@@ -7800,7 +7737,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Robbery",
-    "count": 0
+    "count": 1
   },
   {
     "agency": "Plymouth",
@@ -7809,7 +7746,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 0
+    "count": 33
   },
   {
     "agency": "Plymouth",
@@ -7818,7 +7755,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 23
   },
   {
     "agency": "Plymouth",
@@ -7827,7 +7764,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 0
+    "count": 6
   },
   {
     "agency": "Plymouth",
@@ -7835,107 +7772,107 @@
     "type": "City",
     "year": 2026,
     "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Plymouth",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Quincy",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 18
-  },
-  {
-    "agency": "Quincy",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 10
-  },
-  {
-    "agency": "Quincy",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
     "offense": "Motor Vehicle Theft",
     "count": 2
   },
   {
-    "agency": "Quincy",
+    "agency": "Plymouth",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Quincy",
+    "agency": "Plymouth",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Rape",
     "count": 2
   },
   {
-    "agency": "Quincy",
+    "agency": "Plymouth",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Robbery",
-    "count": 2
+    "count": 0
   },
   {
-    "agency": "Quincy",
+    "agency": "Plymouth",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 9,
     "offense": "Theft",
-    "count": 70
+    "count": 20
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 16
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 3
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Plymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 28
   },
   {
     "agency": "Quincy",
@@ -8061,7 +7998,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 83
+    "count": 82
   },
   {
     "agency": "Quincy",
@@ -8253,67 +8190,67 @@
     "count": 67
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 24
+    "count": 21
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 6
-  },
-  {
-    "agency": "Revere",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
     "count": 9
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 3
+  },
+  {
+    "agency": "Quincy",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 1
+    "count": 6
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 1
+    "count": 2
   },
   {
-    "agency": "Revere",
+    "agency": "Quincy",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 51
+    "count": 78
   },
   {
     "agency": "Revere",
@@ -8631,67 +8568,67 @@
     "count": 34
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 9
+    "count": 11
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
+    "count": 11
+  },
+  {
+    "agency": "Revere",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
     "count": 9
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 4
-  },
-  {
-    "agency": "Somerville",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 6
+    "count": 0
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
     "count": 1
   },
   {
-    "agency": "Somerville",
+    "agency": "Revere",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 92
+    "count": 44
   },
   {
     "agency": "Somerville",
@@ -9009,67 +8946,67 @@
     "count": 50
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 85
+    "count": 8
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 40
+    "count": 8
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 44
+    "count": 11
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Somerville",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
     "count": 4
   },
   {
-    "agency": "Springfield",
+    "agency": "Somerville",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Robbery",
-    "count": 17
-  },
-  {
-    "agency": "Springfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 237
+    "count": 56
   },
   {
     "agency": "Springfield",
@@ -9087,7 +9024,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Burglary",
-    "count": 56
+    "count": 57
   },
   {
     "agency": "Springfield",
@@ -9096,7 +9033,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Motor Vehicle Theft",
-    "count": 74
+    "count": 75
   },
   {
     "agency": "Springfield",
@@ -9132,7 +9069,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 257
+    "count": 258
   },
   {
     "agency": "Springfield",
@@ -9177,7 +9114,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Rape",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Springfield",
@@ -9195,7 +9132,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 242
+    "count": 244
   },
   {
     "agency": "Springfield",
@@ -9213,7 +9150,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 44
+    "count": 45
   },
   {
     "agency": "Springfield",
@@ -9258,7 +9195,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 227
+    "count": 234
   },
   {
     "agency": "Springfield",
@@ -9267,7 +9204,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 99
+    "count": 105
   },
   {
     "agency": "Springfield",
@@ -9276,7 +9213,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 39
+    "count": 45
   },
   {
     "agency": "Springfield",
@@ -9285,7 +9222,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 73
+    "count": 79
   },
   {
     "agency": "Springfield",
@@ -9312,7 +9249,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Robbery",
-    "count": 45
+    "count": 46
   },
   {
     "agency": "Springfield",
@@ -9321,7 +9258,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 210
+    "count": 221
   },
   {
     "agency": "Springfield",
@@ -9330,7 +9267,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 110
   },
   {
     "agency": "Springfield",
@@ -9339,7 +9276,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 0
+    "count": 35
   },
   {
     "agency": "Springfield",
@@ -9348,7 +9285,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 0
+    "count": 70
   },
   {
     "agency": "Springfield",
@@ -9366,88 +9303,88 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Springfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Springfield",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 9,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Taunton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 17
-  },
-  {
-    "agency": "Taunton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 1
-  },
-  {
-    "agency": "Taunton",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
     "count": 4
   },
   {
-    "agency": "Taunton",
+    "agency": "Springfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Murder",
-    "count": 0
+    "month": 9,
+    "offense": "Robbery",
+    "count": 36
   },
   {
-    "agency": "Taunton",
+    "agency": "Springfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Rape",
+    "month": 9,
+    "offense": "Theft",
+    "count": 186
+  },
+  {
+    "agency": "Springfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 88
+  },
+  {
+    "agency": "Springfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 33
+  },
+  {
+    "agency": "Springfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 39
+  },
+  {
+    "agency": "Springfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
     "count": 1
   },
   {
-    "agency": "Taunton",
+    "agency": "Springfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Robbery",
-    "count": 0
+    "month": 10,
+    "offense": "Rape",
+    "count": 2
   },
   {
-    "agency": "Taunton",
+    "agency": "Springfield",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 29
+  },
+  {
+    "agency": "Springfield",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Theft",
-    "count": 31
+    "count": 195
   },
   {
     "agency": "Taunton",
@@ -9765,67 +9702,67 @@
     "count": 24
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 7
+    "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
-    "count": 1
+    "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 2
+    "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 3
+    "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 1
+    "count": 0
   },
   {
-    "agency": "Waltham",
+    "agency": "Taunton",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 31
+    "count": 0
   },
   {
     "agency": "Waltham",
@@ -10140,70 +10077,70 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 24
+    "count": 25
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Aggravated Assault",
-    "count": 12
+    "count": 8
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Burglary",
     "count": 4
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 2
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Rape",
-    "count": 0
+    "count": 4
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Robbery",
-    "count": 0
+    "count": 2
   },
   {
-    "agency": "Weymouth",
+    "agency": "Waltham",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 10,
     "offense": "Theft",
-    "count": 20
+    "count": 21
   },
   {
     "agency": "Weymouth",
@@ -10518,6 +10455,96 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
+    "count": 27
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 10
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 2
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 1
+  },
+  {
+    "agency": "Weymouth",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 15
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Aggravated Assault",
+    "count": 96
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Burglary",
+    "count": 22
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 5,
+    "offense": "Motor Vehicle Theft",
     "count": 26
   },
   {
@@ -10525,34 +10552,7 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
-    "offense": "Aggravated Assault",
-    "count": 69
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Burglary",
-    "count": 27
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
-    "offense": "Motor Vehicle Theft",
-    "count": 38
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Murder",
     "count": 0
   },
@@ -10561,25 +10561,25 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Rape",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Worcester",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Robbery",
-    "count": 11
+    "count": 13
   },
   {
     "agency": "Worcester",
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 4,
+    "month": 5,
     "offense": "Theft",
     "count": 190
   },
@@ -10588,69 +10588,6 @@
     "state": "MA",
     "type": "City",
     "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 0
-  },
-  {
-    "agency": "Worcester",
-    "state": "MA",
-    "type": "City",
-    "year": 2026,
     "month": 6,
     "offense": "Aggravated Assault",
     "count": 0
@@ -10895,6 +10832,69 @@
     "type": "City",
     "year": 2026,
     "month": 9,
+    "offense": "Theft",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Worcester",
+    "state": "MA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Theft",
     "count": 0
   }
