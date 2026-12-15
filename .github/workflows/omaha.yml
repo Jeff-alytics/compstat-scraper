@@ -1,21 +1,17 @@
 name: Monthly Omaha Scrape
 
-# The scrape itself runs on the Hetzner VPS (cron, 15th/16th 12:50 UTC) because
-# police.cityofomaha.org (Akamai) blocks GitHub Actions IPs. This workflow only VERIFIES the
-# committed data's freshness afterward, so a stalled VPS cron still shows red here.
-
 on:
   schedule:
-    - cron: '0 14 15,16 * *'
+    # Omaha updates monthly — check twice daily on 10th-15th
+    - cron: '0 10,18 10-15 * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  verify:
+  scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 
@@ -23,8 +19,36 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Verify data freshness (scraped on VPS)
-        run: python scripts/verify_freshness.py omaha/data/latest.json
+      - name: Install dependencies
+        run: pip install playwright pymupdf
+
+      - name: Install Playwright browsers
+        run: playwright install chromium --with-deps
+
+      - name: Run Omaha scraper
+        run: xvfb-run python omaha/scrape.py
+
+      - name: Check output before saving
+        working-directory: ${{ github.workspace }}
+        run: python scripts/verify_freshness.py omaha/data/latest.json --pre-commit
 
       - name: Show results
-        run: python -c "import json; d=json.load(open('omaha/data/latest.json')); print(f'{len(d)} records, months {sorted(set((r[\"year\"],r[\"month\"]) for r in d))}')"
+        run: python -c "import json; d=json.load(open('omaha/data/latest.json')); print(f'{len(d)} records')"
+
+      - name: Check for changes
+        id: check
+        run: |
+          git diff --quiet omaha/data/latest.json && echo "changed=false" >> $GITHUB_OUTPUT || echo "changed=true" >> $GITHUB_OUTPUT
+
+      - name: Commit and push
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add omaha/data/
+          git commit -m "Update Omaha data $(date -u +%Y-%m-%d)"
+          git pull --rebase origin master && git push
+
+      - name: Verify data freshness
+        working-directory: ${{ github.workspace }}
+        run: python scripts/verify_freshness.py omaha/data/latest.json
