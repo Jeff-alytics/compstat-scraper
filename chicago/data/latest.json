@@ -4,72 +4,9 @@
     "state": "IL",
     "type": "City",
     "year": 2026,
-    "month": 1,
-    "offense": "Aggravated Assault",
-    "count": 940
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Burglary",
-    "count": 391
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Motor Vehicle Theft",
-    "count": 1331
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Murder",
-    "count": 31
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Rape",
-    "count": 153
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Robbery",
-    "count": 372
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
-    "month": 1,
-    "offense": "Theft",
-    "count": 3285
-  },
-  {
-    "agency": "Chicago",
-    "state": "IL",
-    "type": "City",
-    "year": 2026,
     "month": 2,
     "offense": "Aggravated Assault",
-    "count": 868
+    "count": 870
   },
   {
     "agency": "Chicago",
@@ -114,7 +51,7 @@
     "year": 2026,
     "month": 2,
     "offense": "Robbery",
-    "count": 311
+    "count": 312
   },
   {
     "agency": "Chicago",
@@ -123,7 +60,7 @@
     "year": 2026,
     "month": 2,
     "offense": "Theft",
-    "count": 3219
+    "count": 3220
   },
   {
     "agency": "Chicago",
@@ -150,7 +87,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Motor Vehicle Theft",
-    "count": 1523
+    "count": 1525
   },
   {
     "agency": "Chicago",
@@ -168,7 +105,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Rape",
-    "count": 165
+    "count": 163
   },
   {
     "agency": "Chicago",
@@ -186,7 +123,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Theft",
-    "count": 3706
+    "count": 3708
   },
   {
     "agency": "Chicago",
@@ -195,7 +132,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Aggravated Assault",
-    "count": 1128
+    "count": 1127
   },
   {
     "agency": "Chicago",
@@ -204,7 +141,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Burglary",
-    "count": 483
+    "count": 485
   },
   {
     "agency": "Chicago",
@@ -213,7 +150,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Motor Vehicle Theft",
-    "count": 1424
+    "count": 1425
   },
   {
     "agency": "Chicago",
@@ -231,7 +168,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Rape",
-    "count": 135
+    "count": 137
   },
   {
     "agency": "Chicago",
@@ -249,7 +186,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 3655
+    "count": 3656
   },
   {
     "agency": "Chicago",
@@ -267,7 +204,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Burglary",
-    "count": 464
+    "count": 466
   },
   {
     "agency": "Chicago",
@@ -276,7 +213,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Motor Vehicle Theft",
-    "count": 1665
+    "count": 1666
   },
   {
     "agency": "Chicago",
@@ -294,7 +231,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Rape",
-    "count": 162
+    "count": 167
   },
   {
     "agency": "Chicago",
@@ -312,7 +249,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 4112
+    "count": 4116
   },
   {
     "agency": "Chicago",
@@ -330,7 +267,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 541
+    "count": 540
   },
   {
     "agency": "Chicago",
@@ -339,7 +276,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
-    "count": 1623
+    "count": 1624
   },
   {
     "agency": "Chicago",
@@ -357,7 +294,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Rape",
-    "count": 162
+    "count": 166
   },
   {
     "agency": "Chicago",
@@ -375,7 +312,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 3849
+    "count": 3853
   },
   {
     "agency": "Chicago",
@@ -384,7 +321,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 1347
+    "count": 1348
   },
   {
     "agency": "Chicago",
@@ -420,7 +357,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 159
+    "count": 162
   },
   {
     "agency": "Chicago",
@@ -438,7 +375,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 3860
+    "count": 3866
   },
   {
     "agency": "Chicago",
@@ -447,7 +384,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 1278
+    "count": 1281
   },
   {
     "agency": "Chicago",
@@ -456,7 +393,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 546
+    "count": 549
   },
   {
     "agency": "Chicago",
@@ -465,7 +402,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 1603
+    "count": 1608
   },
   {
     "agency": "Chicago",
@@ -483,7 +420,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 150
+    "count": 151
   },
   {
     "agency": "Chicago",
@@ -492,7 +429,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Robbery",
-    "count": 532
+    "count": 530
   },
   {
     "agency": "Chicago",
@@ -501,7 +438,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 3957
+    "count": 3965
   },
   {
     "agency": "Chicago",
@@ -510,7 +447,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 1216
+    "count": 1219
   },
   {
     "agency": "Chicago",
@@ -519,7 +456,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 542
+    "count": 548
   },
   {
     "agency": "Chicago",
@@ -555,7 +492,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 420
+    "count": 423
   },
   {
     "agency": "Chicago",
@@ -564,6 +501,69 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 3759
+    "count": 3780
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 1195
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 640
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 1470
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 34
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 176
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 412
+  },
+  {
+    "agency": "Chicago",
+    "state": "IL",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 3906
   }
 ]
