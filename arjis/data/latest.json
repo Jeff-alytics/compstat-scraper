@@ -4,132 +4,6 @@
     "state": "CA",
     "type": "City",
     "year": 2024,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 18
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 14
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 10
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Rape",
-    "count": 1
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 5
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 91
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 12
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 24
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 10
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Robbery",
-    "count": 3
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Theft",
-    "count": 144
-  },
-  {
-    "agency": "Carlsbad",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
     "month": 11,
     "offense": "Aggravated Assault",
     "count": 8
@@ -1512,130 +1386,130 @@
     "count": 74
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 80
+    "count": 25
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 41
+    "count": 16
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 54
+    "count": 4
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Rape",
-    "count": 6
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 21
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 152
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 63
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 36
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 77
-  },
-  {
-    "agency": "Chula Vista",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
     "offense": "Murder",
     "count": 1
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 10,
+    "year": 2026,
+    "month": 9,
     "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 1
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 51
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 16
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 15
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
     "count": 6
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
-    "offense": "Robbery",
-    "count": 17
+    "offense": "Murder",
+    "count": 0
   },
   {
-    "agency": "Chula Vista",
+    "agency": "Carlsbad",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Carlsbad",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 179
+    "count": 58
   },
   {
     "agency": "Chula Vista",
@@ -3024,130 +2898,130 @@
     "count": 144
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 0
+    "count": 72
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 2
+    "count": 17
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 2
+    "count": 37
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 0
+    "count": 5
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 0
+    "count": 15
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 24
+    "count": 135
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Aggravated Assault",
-    "count": 1
+    "count": 65
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 1
+    "count": 27
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 1
+    "count": 38
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Rape",
-    "count": 1
+    "count": 2
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Robbery",
-    "count": 0
+    "count": 19
   },
   {
-    "agency": "Coronado",
+    "agency": "Chula Vista",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 13
+    "count": 126
   },
   {
     "agency": "Coronado",
@@ -4536,130 +4410,130 @@
     "count": 10
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 21
+    "count": 0
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 12
+    "count": 5
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 22
+    "count": 0
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 12
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 98
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 31
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 11
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 27
-  },
-  {
-    "agency": "El Cajon",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
     "count": 1
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 0
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 5
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 2
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 5
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Coronado",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 10,
     "offense": "Rape",
-    "count": 3
+    "count": 1
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Robbery",
-    "count": 9
+    "count": 2
   },
   {
-    "agency": "El Cajon",
+    "agency": "Coronado",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 102
+    "count": 9
   },
   {
     "agency": "El Cajon",
@@ -6048,130 +5922,67 @@
     "count": 67
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 42
+    "count": 43
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 23
+    "count": 6
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 24
+    "count": 5
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Rape",
     "count": 3
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 9
+    "count": 8
   },
   {
-    "agency": "Escondido",
+    "agency": "El Cajon",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 138
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 30
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 26
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 19
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
-    "count": 1
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Robbery",
-    "count": 17
-  },
-  {
-    "agency": "Escondido",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Theft",
-    "count": 178
+    "count": 48
   },
   {
     "agency": "Escondido",
@@ -7560,130 +7371,130 @@
     "count": 96
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 15
+    "count": 36
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 12
+    "count": 13
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 15
+    "count": 8
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 6
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 108
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 29
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 22
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 10
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 3
+  },
+  {
+    "agency": "Escondido",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
     "count": 4
   },
   {
-    "agency": "La Mesa",
+    "agency": "Escondido",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 5
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 38
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 26
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 15
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 14
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
-    "count": 1
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
-    "count": 1
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Robbery",
-    "count": 5
-  },
-  {
-    "agency": "La Mesa",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 41
+    "count": 121
   },
   {
     "agency": "La Mesa",
@@ -9072,130 +8883,130 @@
     "count": 47
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 18
+    "count": 9
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 6
+    "count": 13
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 22
+    "count": 7
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
+    "offense": "Rape",
+    "count": -1
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 5
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 62
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 22
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 9
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 12
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "La Mesa",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
     "offense": "Rape",
     "count": 3
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
-    "count": 9
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 57
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 18
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 12
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 28
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "National City",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Robbery",
     "count": 7
   },
   {
-    "agency": "National City",
+    "agency": "La Mesa",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 57
+    "count": 77
   },
   {
     "agency": "National City",
@@ -10584,130 +10395,130 @@
     "count": 50
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 44
+    "count": 24
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 44
+    "count": 5
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 34
+    "count": 11
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 2
+    "count": 3
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 16
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 191
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 55
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 52
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 31
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Murder",
-    "count": 1
-  },
-  {
-    "agency": "Oceanside",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
     "count": 9
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 55
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 10,
-    "offense": "Robbery",
+    "offense": "Aggravated Assault",
+    "count": 25
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
     "count": 7
   },
   {
-    "agency": "Oceanside",
+    "agency": "National City",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 10
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 2
+  },
+  {
+    "agency": "National City",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 202
+    "count": 41
   },
   {
     "agency": "Oceanside",
@@ -12096,256 +11907,130 @@
     "count": 149
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "type": "City",
+    "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 180
+    "count": 47
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Aggravated Assault",
-    "count": 441
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 103
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Burglary",
-    "count": 226
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 132
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Motor Vehicle Theft",
-    "count": 408
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
-    "month": 9,
-    "offense": "Murder",
-    "count": 4
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Murder",
-    "count": 5
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
-    "month": 9,
-    "offense": "Rape",
-    "count": 11
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Rape",
-    "count": 35
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
-    "month": 9,
-    "offense": "Robbery",
     "count": 30
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 15
+  },
+  {
+    "agency": "Oceanside",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Oceanside",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 9
+  },
+  {
+    "agency": "Oceanside",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 71
+    "count": 12
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "type": "City",
+    "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 369
+    "count": 172
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 9,
-    "offense": "Theft",
-    "count": 1310
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Aggravated Assault",
-    "count": 183
+    "count": 48
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Aggravated Assault",
-    "count": 395
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 105
+    "count": 31
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Burglary",
-    "count": 250
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 129
+    "count": 13
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Motor Vehicle Theft",
-    "count": 438
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Murder",
     "count": 0
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
-    "offense": "Murder",
+    "offense": "Rape",
     "count": 1
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "type": "City",
+    "year": 2026,
     "month": 10,
-    "offense": "Rape",
+    "offense": "Robbery",
     "count": 5
   },
   {
-    "agency": "San Diego",
+    "agency": "Oceanside",
     "state": "CA",
     "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Rape",
-    "count": 35
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
-    "month": 10,
-    "offense": "Robbery",
-    "count": 30
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Robbery",
-    "count": 86
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "County",
-    "year": 2024,
+    "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 324
-  },
-  {
-    "agency": "San Diego",
-    "state": "CA",
-    "type": "City",
-    "year": 2024,
-    "month": 10,
-    "offense": "Theft",
-    "count": 1422
+    "count": 126
   },
   {
     "agency": "San Diego",
@@ -15118,5 +14803,257 @@
     "month": 8,
     "offense": "Theft",
     "count": 1891
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 187
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Aggravated Assault",
+    "count": 373
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 59
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Burglary",
+    "count": 150
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 60
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Motor Vehicle Theft",
+    "count": 283
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 1
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Murder",
+    "count": 4
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 9
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Rape",
+    "count": 47
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 19
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Robbery",
+    "count": 83
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 321
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 9,
+    "offense": "Theft",
+    "count": 1770
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 205
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 391
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 70
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 165
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 55
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 283
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 1
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 6
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 9
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 62
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 20
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 92
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "County",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 344
+  },
+  {
+    "agency": "San Diego",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 1370
   }
 ]
