@@ -2,7 +2,7 @@ name: Monthly Chicago Scrape
 
 on:
   schedule:
-    - cron: '0 13 15,16 * *'
+    - cron: '16 6 15,16 * *'
   workflow_dispatch:
 
 permissions:

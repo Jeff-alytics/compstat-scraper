@@ -2,7 +2,7 @@ name: Monthly Santa Fe Scrape
 
 on:
   schedule:
-    - cron: '0 14 15,16 * *'
+    - cron: '31 6 15,16 * *'
   workflow_dispatch:
 
 permissions:

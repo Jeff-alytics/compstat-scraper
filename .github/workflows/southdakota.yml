@@ -2,7 +2,7 @@ name: Monthly South Dakota Scrape
 
 on:
   schedule:
-    - cron: '30 12 15,16 * *'
+    - cron: '40 6 15,16 * *'
   workflow_dispatch:
 
 permissions:

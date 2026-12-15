@@ -2,7 +2,7 @@ name: Monthly Arizona Scrape
 
 on:
   schedule:
-    - cron: '0 12 15,16 * *'
+    - cron: '7 6 15,16 * *'
   workflow_dispatch:
 
 permissions:
