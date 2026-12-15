@@ -12,6 +12,7 @@ Output: richmondva/data/latest.json in unified pipeline format.
 """
 
 import json
+import time
 import re
 import sys
 import urllib.request
@@ -86,8 +87,15 @@ def fetch_month_precinct(y, m, precinct):
     e = f"{m}%2F{days_in_month(y, m)}%2F{y}"
     url = BASE.format(b=b, e=e, p=precinct)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        return r.read().decode("utf-8", errors="replace")
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception as e:
+            last = e
+            time.sleep(5 * (attempt + 1))
+    raise last
 
 
 def parse_offense_rows(raw):
@@ -107,6 +115,7 @@ def main():
     window = month_window()
     print(f"Window: {window}")
     all_rows = []
+    failed = []
     for (y, m) in window:
         counts = {o: 0 for o in OFFENSES}
         total_rows = 0
@@ -115,6 +124,7 @@ def main():
                 raw = fetch_month_precinct(y, m, p)
             except Exception as e:
                 print(f"  {y}-{m:02d} precinct {p}: FETCH FAILED {e}")
+                failed.append((y, m, p))
                 continue
             for desc in parse_offense_rows(raw):
                 total_rows += 1
@@ -128,6 +138,11 @@ def main():
         for off, cnt in counts.items():
             all_rows.append({"agency": "Richmond", "state": "VA", "type": "City",
                              "year": y, "month": m, "offense": off, "count": cnt})
+
+    if failed:
+        # A missing precinct means undercounted months; never overwrite good data with them.
+        print(f"\n{len(failed)} precinct fetches failed; not saving partial counts.")
+        sys.exit(1)
 
     if not all_rows:
         print("\nNo data collected.")
