@@ -816,7 +816,7 @@
     "year": 2026,
     "month": 1,
     "offense": "Theft",
-    "count": 456
+    "count": 457
   },
   {
     "agency": "Little Rock",
@@ -906,7 +906,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Motor Vehicle Theft",
-    "count": 43
+    "count": 42
   },
   {
     "agency": "Little Rock",
@@ -942,7 +942,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Theft",
-    "count": 569
+    "count": 568
   },
   {
     "agency": "Little Rock",
@@ -1005,7 +1005,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 603
+    "count": 602
   },
   {
     "agency": "Little Rock",
@@ -1068,7 +1068,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 599
+    "count": 600
   },
   {
     "agency": "Little Rock",
@@ -1194,7 +1194,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 690
+    "count": 689
   },
   {
     "agency": "Little Rock",
@@ -1212,7 +1212,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 152
+    "count": 153
   },
   {
     "agency": "Little Rock",
@@ -1239,7 +1239,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 27
+    "count": 25
   },
   {
     "agency": "Little Rock",
@@ -1257,7 +1257,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 657
+    "count": 660
   },
   {
     "agency": "Little Rock",
@@ -1266,7 +1266,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 287
+    "count": 272
   },
   {
     "agency": "Little Rock",
@@ -1275,7 +1275,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 125
+    "count": 128
   },
   {
     "agency": "Little Rock",
@@ -1302,7 +1302,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 21
+    "count": 19
   },
   {
     "agency": "Little Rock",
@@ -1320,6 +1320,132 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 571
+    "count": 595
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Aggravated Assault",
+    "count": 177
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Burglary",
+    "count": 111
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 39
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Murder",
+    "count": 3
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Rape",
+    "count": 15
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Robbery",
+    "count": 25
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Theft",
+    "count": 588
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Aggravated Assault",
+    "count": 193
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Burglary",
+    "count": 115
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Motor Vehicle Theft",
+    "count": 38
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Murder",
+    "count": 6
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Rape",
+    "count": 12
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Robbery",
+    "count": 30
+  },
+  {
+    "agency": "Little Rock",
+    "state": "AR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Theft",
+    "count": 466
   }
 ]
