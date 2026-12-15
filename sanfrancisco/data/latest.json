@@ -51,7 +51,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 1367
+    "count": 1399
   },
   {
     "agency": "San Francisco",
@@ -105,7 +105,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 295
+    "count": 296
   },
   {
     "agency": "San Francisco",
@@ -168,7 +168,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 256
+    "count": 257
   },
   {
     "agency": "San Francisco",
@@ -177,7 +177,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1272
+    "count": 1276
   },
   {
     "agency": "San Francisco",
@@ -204,7 +204,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Rape",
-    "count": 22
+    "count": 23
   },
   {
     "agency": "San Francisco",
@@ -231,7 +231,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 230
+    "count": 231
   },
   {
     "agency": "San Francisco",
@@ -240,7 +240,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1234
+    "count": 1220
   },
   {
     "agency": "San Francisco",
@@ -249,7 +249,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 185
+    "count": 187
   },
   {
     "agency": "San Francisco",
@@ -267,7 +267,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Rape",
-    "count": 18
+    "count": 21
   },
   {
     "agency": "San Francisco",
@@ -276,7 +276,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Robbery",
-    "count": 92
+    "count": 91
   },
   {
     "agency": "San Francisco",
@@ -285,7 +285,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Aggravated Assault",
-    "count": 162
+    "count": 163
   },
   {
     "agency": "San Francisco",
@@ -303,7 +303,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 936
+    "count": 975
   },
   {
     "agency": "San Francisco",
@@ -312,7 +312,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Motor Vehicle Theft",
-    "count": 187
+    "count": 192
   },
   {
     "agency": "San Francisco",
@@ -321,7 +321,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Murder",
-    "count": 1
+    "count": 3
   },
   {
     "agency": "San Francisco",
@@ -330,7 +330,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Rape",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "San Francisco",
@@ -339,7 +339,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Robbery",
-    "count": 16
+    "count": 50
   },
   {
     "agency": "San Francisco",
@@ -348,7 +348,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Aggravated Assault",
-    "count": 25
+    "count": 56
   },
   {
     "agency": "San Francisco",
@@ -357,7 +357,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Burglary",
-    "count": 21
+    "count": 55
   },
   {
     "agency": "San Francisco",
@@ -366,7 +366,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Theft",
-    "count": 115
+    "count": 299
   },
   {
     "agency": "San Francisco",
@@ -375,6 +375,6 @@
     "year": 2026,
     "month": 12,
     "offense": "Motor Vehicle Theft",
-    "count": 29
+    "count": 70
   }
 ]
