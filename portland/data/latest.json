@@ -33,7 +33,7 @@
     "year": 2025,
     "month": 12,
     "offense": "Aggravated Assault",
-    "count": 252
+    "count": 253
   },
   {
     "agency": "Portland",
@@ -177,7 +177,7 @@
     "year": 2026,
     "month": 2,
     "offense": "Motor Vehicle Theft",
-    "count": 263
+    "count": 261
   },
   {
     "agency": "Portland",
@@ -222,7 +222,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Burglary",
-    "count": 274
+    "count": 275
   },
   {
     "agency": "Portland",
@@ -231,7 +231,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Theft",
-    "count": 2291
+    "count": 2292
   },
   {
     "agency": "Portland",
@@ -240,7 +240,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Motor Vehicle Theft",
-    "count": 358
+    "count": 356
   },
   {
     "agency": "Portland",
@@ -267,7 +267,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Aggravated Assault",
-    "count": 288
+    "count": 287
   },
   {
     "agency": "Portland",
@@ -276,7 +276,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Burglary",
-    "count": 244
+    "count": 242
   },
   {
     "agency": "Portland",
@@ -285,7 +285,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 2069
+    "count": 2073
   },
   {
     "agency": "Portland",
@@ -339,7 +339,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Burglary",
-    "count": 331
+    "count": 333
   },
   {
     "agency": "Portland",
@@ -348,7 +348,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 2181
+    "count": 2185
   },
   {
     "agency": "Portland",
@@ -357,7 +357,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Motor Vehicle Theft",
-    "count": 244
+    "count": 243
   },
   {
     "agency": "Portland",
@@ -375,7 +375,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Rape",
-    "count": 36
+    "count": 35
   },
   {
     "agency": "Portland",
@@ -384,7 +384,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Robbery",
-    "count": 71
+    "count": 72
   },
   {
     "agency": "Portland",
@@ -402,7 +402,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Burglary",
-    "count": 274
+    "count": 277
   },
   {
     "agency": "Portland",
@@ -411,7 +411,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 2086
+    "count": 2089
   },
   {
     "agency": "Portland",
@@ -438,7 +438,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 34
+    "count": 35
   },
   {
     "agency": "Portland",
@@ -456,7 +456,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 318
+    "count": 319
   },
   {
     "agency": "Portland",
@@ -465,7 +465,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 346
+    "count": 348
   },
   {
     "agency": "Portland",
@@ -474,7 +474,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 2251
+    "count": 2254
   },
   {
     "agency": "Portland",
@@ -519,7 +519,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 289
+    "count": 291
   },
   {
     "agency": "Portland",
@@ -528,7 +528,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 311
+    "count": 312
   },
   {
     "agency": "Portland",
@@ -537,7 +537,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 2328
+    "count": 2337
   },
   {
     "agency": "Portland",
@@ -546,7 +546,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 331
+    "count": 337
   },
   {
     "agency": "Portland",
@@ -573,7 +573,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 69
+    "count": 70
   },
   {
     "agency": "Portland",
@@ -582,7 +582,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 289
+    "count": 290
   },
   {
     "agency": "Portland",
@@ -591,7 +591,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 272
+    "count": 273
   },
   {
     "agency": "Portland",
@@ -600,7 +600,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 2180
+    "count": 2177
   },
   {
     "agency": "Portland",
@@ -609,7 +609,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 308
+    "count": 332
   },
   {
     "agency": "Portland",
@@ -636,7 +636,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Robbery",
-    "count": 71
+    "count": 72
   },
   {
     "agency": "Portland",
@@ -645,7 +645,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Aggravated Assault",
-    "count": 252
+    "count": 257
   },
   {
     "agency": "Portland",
@@ -654,7 +654,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 338
+    "count": 339
   },
   {
     "agency": "Portland",
@@ -663,7 +663,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 2013
+    "count": 2009
   },
   {
     "agency": "Portland",
@@ -672,6 +672,69 @@
     "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 348
+    "count": 374
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Murder",
+    "count": 3
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Rape",
+    "count": 25
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Robbery",
+    "count": 50
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Aggravated Assault",
+    "count": 234
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Burglary",
+    "count": 321
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Theft",
+    "count": 2199
+  },
+  {
+    "agency": "Portland",
+    "state": "OR",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Motor Vehicle Theft",
+    "count": 237
   }
 ]
