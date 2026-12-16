@@ -1813,7 +1813,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 1377,
+    "count": 1375,
     "state": "MI",
     "type": "City"
   },
@@ -3586,7 +3586,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 13,
+    "count": 12,
     "state": "MI",
     "type": "County"
   },
@@ -4522,7 +4522,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 30,
+    "count": 32,
     "state": "MI",
     "type": "County"
   },
@@ -5530,7 +5530,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 14,
+    "count": 13,
     "state": "MI",
     "type": "City"
   },
@@ -5908,7 +5908,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 1375,
+    "count": 1373,
     "state": "MI",
     "type": "City"
   },
