@@ -1230,7 +1230,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 159
+    "count": 160
   },
   {
     "agency": "Brooklyn Park",
@@ -1689,7 +1689,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Burglary",
-    "count": 11
+    "count": 12
   },
   {
     "agency": "Brooklyn Park",
@@ -1725,7 +1725,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 99
+    "count": 100
   },
   {
     "agency": "Burnsville",
@@ -5298,7 +5298,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Murder",
-    "count": 2
+    "count": 1
   },
   {
     "agency": "Minneapolis",
@@ -5325,7 +5325,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 1274
+    "count": 1275
   },
   {
     "agency": "Minneapolis",
@@ -5388,7 +5388,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1140
+    "count": 1141
   },
   {
     "agency": "Minneapolis",
@@ -5406,7 +5406,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 212
+    "count": 213
   },
   {
     "agency": "Minneapolis",
@@ -5451,7 +5451,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1053
+    "count": 1054
   },
   {
     "agency": "Minneapolis",
@@ -5460,7 +5460,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Aggravated Assault",
-    "count": 219
+    "count": 220
   },
   {
     "agency": "Minneapolis",
@@ -5505,7 +5505,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 950
+    "count": 955
   },
   {
     "agency": "Minnetonka",
@@ -5604,7 +5604,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Burglary",
-    "count": 11
+    "count": 13
   },
   {
     "agency": "Minnetonka",
@@ -5622,7 +5622,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 47
+    "count": 50
   },
   {
     "agency": "Minnetonka",
@@ -5657,8 +5657,17 @@
     "type": "City",
     "year": 2026,
     "month": 6,
+    "offense": "Rape",
+    "count": 1
+  },
+  {
+    "agency": "Minnetonka",
+    "state": "MN",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
     "offense": "Theft",
-    "count": 43
+    "count": 52
   },
   {
     "agency": "Minnetonka",
@@ -5667,7 +5676,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 7
+    "count": 8
   },
   {
     "agency": "Minnetonka",
@@ -5685,7 +5694,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 25
+    "count": 31
   },
   {
     "agency": "Minnetonka",
@@ -5721,7 +5730,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 44
+    "count": 51
   },
   {
     "agency": "Minnetonka",
@@ -5730,7 +5739,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 2
+    "count": 3
   },
   {
     "agency": "Minnetonka",
@@ -5739,7 +5748,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 7
+    "count": 8
   },
   {
     "agency": "Minnetonka",
@@ -5757,7 +5766,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "Minnetonka",
@@ -5766,7 +5775,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 26
+    "count": 38
   },
   {
     "agency": "Minnetonka",
@@ -5811,7 +5820,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 41
+    "count": 56
   },
   {
     "agency": "Minnetonka",
@@ -5838,7 +5847,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Motor Vehicle Theft",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "Minnetonka",
@@ -5865,7 +5874,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 44
+    "count": 49
   },
   {
     "agency": "Plymouth",
@@ -7782,7 +7791,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Theft",
-    "count": 64
+    "count": 65
   },
   {
     "agency": "Woodbury",
@@ -8349,7 +8358,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 27
+    "count": 28
   },
   {
     "agency": "Wright",
@@ -8376,7 +8385,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "Wright",
@@ -8412,7 +8421,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 10
+    "count": 11
   },
   {
     "agency": "Wright",
@@ -8449,5 +8458,41 @@
     "month": 10,
     "offense": "Theft",
     "count": 22
+  },
+  {
+    "agency": "Wright",
+    "state": "MN",
+    "type": "County",
+    "year": 2026,
+    "month": 11,
+    "offense": "Aggravated Assault",
+    "count": 5
+  },
+  {
+    "agency": "Wright",
+    "state": "MN",
+    "type": "County",
+    "year": 2026,
+    "month": 11,
+    "offense": "Burglary",
+    "count": 3
+  },
+  {
+    "agency": "Wright",
+    "state": "MN",
+    "type": "County",
+    "year": 2026,
+    "month": 11,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Wright",
+    "state": "MN",
+    "type": "County",
+    "year": 2026,
+    "month": 11,
+    "offense": "Theft",
+    "count": 19
   }
 ]
